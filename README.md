@@ -38,16 +38,6 @@ A clear, honest, colorblind-friendly visual analysis of Seaborn's restaurant `ti
 - [x] One-sentence takeaway sits directly under every chart + consolidated in [`TAKEAWAYS.md`](TAKEAWAYS.md)
 - [x] Combined 2×2 dashboard saved at `150 dpi` (`tips_dashboard.png`) with `plt.tight_layout()`
 
-## How to Run or Submit
 
-### View Locally
-- Open `tips_dashboard.png` for the 4-panel overview, or open `tips_visualization.html` in any browser.
-- Run interactively:
-  ```bash
-  pip install jupyter pandas numpy matplotlib seaborn scikit-learn
-  jupyter notebook tips_visualization.ipynb
-  ```
 
-### Submit to InternCircle ("My Tasks")
-1. Upload the contents of this folder (`tips_visualization.ipynb`, `tips_dashboard.png`, `TAKEAWAYS.md`, `README.md`, `figures/`, `tips_raw.csv`, and optionally `tips_visualization.html`) to a public **GitHub** repo or **Google Drive** folder with view access enabled.
-2. Paste the shareable link (plus the takeaways from [`TAKEAWAYS.md`](TAKEAWAYS.md)) into your InternCircle dashboard.
+
